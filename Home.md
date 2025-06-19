@@ -40,7 +40,7 @@ Phase 2 shifts focus to visual novel games as the primary medium for cultural re
 
 #### Current Development Activities
 - **[Zotero Research Library](https://www.zotero.org/groups/6030825/workshop_development/library)**: Collaborative collection of relevant academic literature on cultural representation, game-based learning, and inclusive education
-- **Curated List of Visual Novel Games**: Development of comprehensive catalog showcasing cultural representation in visual novel format
+- **[Curated List of Visual Novel Games](https://github.com/RutgersGRID/CulturalGamesWorkshop/wiki/Curated-Visual-Novel-Games)**: Development of comprehensive catalog showcasing cultural representation in visual novel format
 - **GRID Visual Novel Engine**: Deployment and documentation of user-friendly visual novel creation tool for faculty use
 - **Visual Novel Workshop Materials**: Adaptation of Phase 1 content to focus on narrative-based games and creation tools
 - **UEI Integration Planning**: Analyzing UEI Classroom Inclusivity Series requirements and badging structure
