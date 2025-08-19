@@ -75,11 +75,11 @@ Website: https://diversity.rutgers.edu/node/3180
 ### Badging Structure Integration
 The workshop content is being developed to align with UEI's competency-based badging system:
 
-- **Competency 1**: [Details to be mapped during Phase 2]
-- **Competency 2**: [Details to be mapped during Phase 2]  
-- **Competency 3**: [Details to be mapped during Phase 2]
+- **Competency 1**: "identify and explain key principles embedded in well-designed video games that promote deep learning, engagement, and motivation"
+- **Competency 2**: "describe how game-based learning cultivates empathy and cross-cultural competence (3)"
+- **Competency 3**: "propose strategies for effectively integrating game-based learning into higher education curricula"
 
-*Note: Specific competency alignments will be documented as Phase 2 development progresses.*
+*Note: Competencies are still in draft (from NotebookLM). Specific competency alignments will be documented as Phase 2 development progresses.*
 
 ## Research & Development Resources
 
@@ -112,7 +112,7 @@ The workshop content is being developed to align with UEI's competency-based bad
 ## Project Team & Contacts
 
 **Project Lead**: Kenny Chen and Mary Labrada  
-**UEI Partnership Contact**: Kate/Kalynn  
+**UEI Partnership Contact**:   
 **Academic Research Support**: Mary Labrada  
 **GRID Lab Coordinator**: Kenny Chen
 
