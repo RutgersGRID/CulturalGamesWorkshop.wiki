@@ -131,9 +131,8 @@ The workshop content is being developed to align with UEI's competency-based bad
 4. Conduct additional pilot workshops for refinement
 
 ## Zoom AI Meeting Notes
-[Meeting on 8.19.25](https://github.com/RutgersGRID/CulturalGamesWorkshop/wiki/8.19.25-Meeting-Summary-for-Cultural-Games-Meeting:-Kenny-Mary)
-
-[Meeting on 6.18.25](https://github.com/RutgersGRID/CulturalGamesWorkshop/wiki/6.18.25-Meeting-Summary)
+1. [Meeting on 8.19.25](https://github.com/RutgersGRID/CulturalGamesWorkshop/wiki/8.19.25-Meeting-Summary-for-Cultural-Games-Meeting:-Kenny-Mary)
+1. [Meeting on 6.18.25](https://github.com/RutgersGRID/CulturalGamesWorkshop/wiki/6.18.25-Meeting-Summary)
 ---
 
 *Last Updated: [Current Date] | This wiki serves as a living document and will be updated throughout project development.*
