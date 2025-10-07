@@ -1,6 +1,11 @@
 # Cultural Representation in Games: Educational Workshop Development
 ## Project Wiki
 
+
+### Zoom AI Meeting Notes
+
+
+
 ### Project Overview
 
 This project develops a comprehensive educational workshop examining how games can authentically represent diverse cultural experiences and serve as powerful tools for inclusive education. Beginning with an initial pilot workshop focused on analyzing games like Venba and Never Alone, the project aims to create a scalable, research-backed educational resource that will ultimately be integrated into [Rutgers University Equity Inclusion's (UEI) Classroom Inclusivity Series](https://diversity.rutgers.edu/node/3180). The workshop emphasizes moving beyond surface-level cultural representation to examine how game mechanics, narrative design, and community collaboration can create meaningful educational experiences that foster empathy, cultural understanding, and inclusive teaching practices across academic disciplines.
